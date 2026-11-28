@@ -21,7 +21,8 @@ Latest Automated Screenshots
 <img src="https://github.com/zoff99/tox_push_msg_app/releases/download/nightly/android_screen01_21.png" width="150">&nbsp;<img src="https://github.com/zoff99/tox_push_msg_app/releases/download/nightly/android_screen01_29.png" width="150">&nbsp;<img src="https://github.com/zoff99/tox_push_msg_app/releases/download/nightly/android_screen01_33.png" width="150">&nbsp;<img src="https://github.com/zoff99/tox_push_msg_app/releases/download/nightly/android_screen01_35.png" width="150">
 
 
-#### 🚀 Featured Applications
+🚀 Featured Applications
+=
 
 Join a growing community of security-conscious people. Check out these featured applications:
 
