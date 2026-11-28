@@ -21,12 +21,12 @@ Latest Automated Screenshots
 <img src="https://github.com/zoff99/tox_push_msg_app/releases/download/nightly/android_screen01_21.png" width="150">&nbsp;<img src="https://github.com/zoff99/tox_push_msg_app/releases/download/nightly/android_screen01_29.png" width="150">&nbsp;<img src="https://github.com/zoff99/tox_push_msg_app/releases/download/nightly/android_screen01_33.png" width="150">&nbsp;<img src="https://github.com/zoff99/tox_push_msg_app/releases/download/nightly/android_screen01_35.png" width="150">
 
 
-🚀 Featured Applications
-=
+#### 🚀 Featured Applications
 
 Join a growing community of security-conscious people. Check out these featured applications:
 
 *   **[TRIfA](https://github.com/zoff99/ToxAndroidRefImpl)**: The Tox flagship secure messenger for Android.
+*   **[TRIfAma](https://github.com/zoff99/trifa_ma)**: The Tox flagship messenger - More Appeal, same Tox.
 *   **[TRIfA for Desktop](https://github.com/Zoxcore/trifa_material)**: The feature rich Tox Desktop Messaging Client.
 *   **[Tox Push Msgs](https://github.com/zoff99/tox_push_msg_app)**: The Companion App for TRIfA and TRIfA for Desktop to enable Push Messages.
 *   **[ToxProxy](https://github.com/zoff99/ToxProxy)**: Offline message relay functionality for TRIfA and TRIfA for Desktop.
